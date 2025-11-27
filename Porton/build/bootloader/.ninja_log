@@ -1,0 +1,186 @@
+# ninja log v6
+70	403	7835540589966911	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/util.c.obj	a8d21ab7ca548494
+122	490	7835540590487214	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	a8a7aa554ff5af7a
+163	555	7835540590897560	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	3438c4665544a310
+53	668	7835540589781454	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_lock.c.obj	4f95acccb3a856fc
+78	687	7835540590046913	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	9cd312cc37f4ad96
+149	811	7835540590747208	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	813018a2a8f65852
+34	856	7835540589601342	esp-idf/log/CMakeFiles/__idf_log.dir/src/noos/log_timestamp.c.obj	cb9a1a50291d75a8
+92	875	7835540590186939	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj	609d411715a86f56
+43	882	7835540589691583	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	631bb1f80ef7fe1b
+101	903	7835540590267226	esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj	cfdb10d5c0d07a71
+157	946	7835540590827719	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	594eefb256264fd7
+107	954	7835540590337064	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	1205078b627729e8
+85	971	7835540590116955	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj	e9d27ac00ff94e5f
+62	1096	7835540589886913	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	2b8cefc5bfc87650
+130	1142	7835540590566898	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_uart.c.obj	ffc3dcf5d735346b
+170	1249	7835540590967586	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	e2f25df7a6d21183
+555	1429	7835540594813300	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	1ca889fe61220d56
+669	1452	7835540595948941	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	36a73a73c46dd1d9
+492	1504	7835540594187135	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	79e2a56225406cfe
+115	1524	7835540590407069	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	7ed1ddec05a2151
+404	1631	7835540593301739	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	fa39c0fc50906a47
+954	1763	7835540598804808	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	a33561f90f0b76e5
+903	1884	7835540598299592	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	7df3045dd9a9e7f3
+1096	1892	7835540600226528	esp-idf/log/liblog.a	c601eb0006664f6b
+946	1957	7835540598729408	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	f804d083c4a2894f
+138	1997	7835540590636927	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	57a105e0f0e7f5bb
+858	2082	7835540597839335	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	80e244906dcf866e
+972	2137	7835540598974977	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	ec924651dfad248f
+811	2386	7835540597374210	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	1b3e9bcb174e8d71
+875	2493	7835540598019326	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	831c5fa9353537ed
+882	2580	7835540598079324	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	b0a2bc1450567fde
+1430	2653	7835540603561559	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	5c09e5c26ef4dfcc
+1143	2725	7835540600686499	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	a816cf79231c2e2b
+1250	2750	7835540601762746	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	3c0b9f4b860ff3b9
+1997	2776	7835540609235846	esp-idf/esp_rom/libesp_rom.a	a40582cddf71a2a1
+1884	2841	7835540608100325	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	a0da3f0305fac828
+1504	2931	7835540604306989	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	95fa092d0d26ecab
+1957	3003	7835540608835567	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	e8dcc78631bf621a
+1892	3030	7835540608180107	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	f82eb3584cb96462
+1764	3197	7835540606904404	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	a312a8b66ca1b850
+1452	3213	7835540603782173	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	1c46ec900d12a775
+2137	3237	7835540610631421	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	e37e1a645ec41b7
+1524	3301	7835540604506889	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	488105a7a5f02ccb
+687	3323	7835540596138955	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	f26a2334349f89e3
+1631	3395	7835540605572877	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	28a60b96c02c1725
+2776	3414	7835540617022054	esp-idf/esp_common/libesp_common.a	fe7b09865b39b21f
+2082	3424	7835540610081558	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	fc1e769217cd61ff
+2387	3432	7835540613128638	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	7651513f07a21e46
+2751	3622	7835540616770908	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	920f26d1e6b6900c
+3238	3690	7835540621634893	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_soc.c.obj	99ff11ed3d037b9f
+3031	3874	7835540619573068	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_loader.c.obj	4effc4a024381776
+2581	3885	7835540615069630	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	e3a87732ea625eb7
+2932	3952	7835540618577683	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj	38813f72487066c8
+3414	4050	7835540623405410	esp-idf/esp_hw_support/libesp_hw_support.a	cac617bbb8246469
+3395	4073	7835540623215560	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	4ac18a54e0574307
+3213	4192	7835540621400033	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console_loader.c.obj	100a0fb2217c4fcb
+3432	4200	7835540623585598	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	6efa79f5f620c86
+3323	4314	7835540622490095	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_panic.c.obj	6f5d1ff7532d828
+3197	4371	7835540621239884	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_console.c.obj	687fe91dd6e54c47
+2654	4412	7835540615799903	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	275683b12a97f019
+3622	4422	7835540625486896	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	3e75d6139aefcef2
+3425	4439	7835540623505562	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	5d076a43400a4992
+2493	4590	7835540614194444	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	5a957d09640d11ec
+4050	4600	7835540629757780	esp-idf/esp_system/libesp_system.a	9aa60b35d46188f1
+3690	4623	7835540626161751	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	8e10e9ab956db757
+4201	4835	7835540631271884	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	85d273cb22c7702f
+4314	4843	7835540632408055	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	cfefeac784b2fe75
+3003	4856	7835540619303028	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_init.c.obj	d82df143ec1950bf
+4371	4865	7835540632973644	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj	401219e026066856
+4440	4985	7835540633664131	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	6ed4e6c67f87ea52
+3874	5014	7835540628004435	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	89b4e0e61843b4a1
+4074	5078	7835540630000230	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	b004bddec855ab61
+4423	5090	7835540633484137	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	7d5e4516691df3e5
+3885	5104	7835540628114424	esp-idf/hal/CMakeFiles/__idf_hal.dir/wdt_hal_iram.c.obj	faa199b7706436c1
+4412	5116	7835540633383942	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	bac9bdd2c2bff1e0
+3301	5138	7835540622270311	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/bootloader_esp32.c.obj	cdf3a4d0b69bf050
+4590	5217	7835540635166578	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	47a30ae8fb5b10e7
+4623	5226	7835540635496654	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/emac_periph.c.obj	4441edb835647b95
+4600	5234	7835540635256444	esp-idf/efuse/libefuse.a	89d2ee6604d5cafd
+4985	5359	7835540639114243	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdm_periph.c.obj	b905c1181858d4a
+3952	5435	7835540628784912	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	ae28b0044ba9abfd
+2725	5455	7835540616520436	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	b4670854b5ae48b
+4836	5483	7835540637616364	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	cbea24cf1bd1d1d9
+4843	5505	7835540637696379	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	963be60ce3df9bea
+4856	5513	7835540637827569	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/pcnt_periph.c.obj	98f93a4366437f5f
+2841	5521	7835540617671887	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	45684352b9cb374b
+4865	5532	7835540637908905	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rmt_periph.c.obj	e0beecb2c7a05dfc
+5226	5632	7835540641525766	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/touch_sensor_periph.c.obj	8705175eeef313f8
+5015	5689	7835540639404348	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/i2s_periph.c.obj	a2a5b8112e0c8187
+5104	5720	7835540640310108	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/lcd_periph.c.obj	2ad51b945766f8de
+5139	5723	7835540640650265	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	1cc65f84195a9e3d
+5090	5729	7835540640160334	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/timer_periph.c.obj	324b3b698245a62a
+5116	5739	7835540640430323	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mcpwm_periph.c.obj	1f19995f2c4f5de0
+5079	5741	7835540640050289	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/i2c_periph.c.obj	31ec71849c8e4c0d
+5234	5842	7835540641605556	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/twai_periph.c.obj	b118c33ec2790b89
+5435	5849	7835540643612166	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	8f517c875fdc8b06
+5632	5851	7835540647444695	project_elf_src_esp32.c	50b5dfa778020455
+5632	5851	7835540647444695	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/project_elf_src_esp32.c	50b5dfa778020455
+5217	5867	7835540641435584	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	7ab2a4fdc680f6f
+5359	5892	7835540642851471	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/wdt_periph.c.obj	cf175626643fa63a
+5505	5909	7835540644317389	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/power_supply_periph.c.obj	9853ef4f528e03b3
+5513	5917	7835540644397384	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	247b5b269eb405dd
+5456	5938	7835540643822245	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rtc_io_periph.c.obj	2ed4f599cb4bfd22
+5483	5978	7835540644087404	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	269d70851d50b669
+5532	6020	7835540644587542	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	38b2a9c69338ed4b
+5851	6046	7835540647774662	CMakeFiles/bootloader.elf.dir/project_elf_src_esp32.c.obj	b67cf7d26bebc86e
+5521	6165	7835540644467544	esp-idf/bootloader_support/libbootloader_support.a	68bcfb990bf8237b
+5689	6176	7835540646158998	esp-idf/main/CMakeFiles/__idf_main.dir/bootloader_start.c.obj	ae34bb8cbd2b7124
+6165	6356	7835540650921518	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	90715ca50c3a55b3
+6356	6564	7835540652822677	esp-idf/spi_flash/libspi_flash.a	4836f39a22439df7
+6564	6769	7835540654902424	esp-idf/hal/libhal.a	6b4bb77149db920f
+4192	6771	7835540631181886	esp-idf/micro-ecc/CMakeFiles/__idf_micro-ecc.dir/uECC_verify_antifault.c.obj	f63f76c8f2c6dcd4
+6771	6941	7835540656982840	esp-idf/micro-ecc/libmicro-ecc.a	e152673756c2394c
+6941	7274	7835540658668158	esp-idf/soc/libsoc.a	27a881052bdf876f
+7274	7446	7835540661999860	esp-idf/xtensa/libxtensa.a	d7d394849c0be3d8
+7446	7617	7835540663725844	esp-idf/main/libmain.a	720953d8fd48da6b
+7617	8212	7835540665426501	bootloader.elf	16549aac7b5b04b7
+8213	8943	7835540678590024	.bin_timestamp	5be65a0bfeb98482
+8213	8943	7835540678590024	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/.bin_timestamp	5be65a0bfeb98482
+8944	9184	7835540678694635	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+8944	9184	7835540678694635	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+50	175	7835542195546516	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+50	175	7835542195546516	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	159	7835542965188948	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	159	7835542965188948	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+35	158	7835544418972248	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+35	158	7835544418972248	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+35	151	7835544576836132	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+35	151	7835544576836132	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	159	7835545025283165	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	159	7835545025283165	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	184	7835545114910492	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	184	7835545114910492	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+40	165	7835545541453918	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+40	165	7835545541453918	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	157	7835546736263895	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	157	7835546736263895	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	164	7835552399399941	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	164	7835552399399941	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	155	7835554046526814	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	155	7835554046526814	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+108	385	7835595662161209	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+108	385	7835595662161209	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+65	321	7835596616030400	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+65	321	7835596616030400	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+51	275	7835598323898156	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+51	275	7835598323898156	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+33	143	7835657241488794	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+33	143	7835657241488794	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+89	262	7835728939782612	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+89	262	7835728939782612	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+124	336	7841076930522796	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+124	336	7841076930522796	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+97	358	7841081725983759	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+97	358	7841081725983759	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+93	363	7841082447900768	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+93	363	7841082447900768	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+112	304	7841482870866502	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+112	304	7841482870866502	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+42	168	7841515937762268	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+42	168	7841515937762268	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+71	209	7841641634243759	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+71	209	7841641634243759	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	151	7841643365734945	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	151	7841643365734945	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	151	7841643804934634	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	151	7841643804934634	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	149	7841644864200244	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	149	7841644864200244	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	173	7841650046657214	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	173	7841650046657214	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+33	152	7841650670586716	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+33	152	7841650670586716	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	170	7841764618617353	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+39	170	7841764618617353	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	163	7841765030343934	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+37	163	7841765030343934	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	159	7841768230657387	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	159	7841768230657387	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	168	7841774230813359	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+38	168	7841774230813359	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	161	7841788756212175	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+34	161	7841788756212175	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+36	172	7841795417190727	esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c
+36	172	7841795417190727	D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader/esp-idf/esptool_py/CMakeFiles/bootloader_check_size	f899a962cfee08c

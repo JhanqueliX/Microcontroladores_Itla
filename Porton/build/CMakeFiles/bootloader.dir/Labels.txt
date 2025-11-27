@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/CMakeFiles/bootloader
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/CMakeFiles/bootloader.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/CMakeFiles/bootloader-complete.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/ESTUDIOS/Documentos ITLA/2025-C3 ITLA/Microcontroladores/Tareas mic/Porton/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
